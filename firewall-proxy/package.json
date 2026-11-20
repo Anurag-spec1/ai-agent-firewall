@@ -8,7 +8,7 @@
     "node": ">=20"
   },
   "scripts": {
-    "start": "node src/index.js",
+    "start": "node init && node src/index.js",
     "test": "node --test",
     "validate-policy": "node scripts/validate-policy.js ../policy/policies.yaml"
   },

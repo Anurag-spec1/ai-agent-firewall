@@ -4,9 +4,11 @@
   "description": "Scripted AI agent that fires the 4 demo scenarios at the firewall",
   "main": "simulate.js",
   "private": true,
-  "engines": { "node": ">=20" },
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
-    "start": "node simulate.js",
+    "start": "node init && node simulate.js",
     "sql": "node gemini-sql-agent.js",
     "test": "node --test"
   }
